@@ -21,6 +21,8 @@
   - [English](https://www.wcjmconnect.com/cms/usb-type-c-connector-smt-straddle-mount-selection-guide) · [Deutsch](https://www.wcjmconnect.com/de/cms/usb-type-c-connector-smt-straddle-mount-selection-guide) · [Español](https://www.wcjmconnect.com/es/cms/usb-type-c-connector-smt-straddle-mount-selection-guide) · [日本語](https://www.wcjmconnect.com/ja/cms/usb-type-c-connector-smt-straddle-mount-selection-guide) · [Tiếng Việt](https://www.wcjmconnect.com/vi/cms/usb-type-c-connector-smt-straddle-mount-selection-guide) · [한국어](https://www.wcjmconnect.com/ko/cms/usb-type-c-connector-smt-straddle-mount-selection-guide)
 - **Wire-to-Board (WTB) Positive-Lock Connector Selection Guide** (1.00 mm – 2.50 mm pitch, vibration retention, SMT hold-downs & second-source validation):
   - [English](https://www.wcjmconnect.com/cms/wire-to-board-positive-lock-connector-selection-guide) · [Deutsch](https://www.wcjmconnect.com/de/cms/wire-to-board-positive-lock-connector-selection-guide) · [Español](https://www.wcjmconnect.com/es/cms/wire-to-board-positive-lock-connector-selection-guide) · [日本語](https://www.wcjmconnect.com/ja/cms/wire-to-board-positive-lock-connector-selection-guide) · [Tiếng Việt](https://www.wcjmconnect.com/vi/cms/wire-to-board-positive-lock-connector-selection-guide) · [한국어](https://www.wcjmconnect.com/ko/cms/wire-to-board-positive-lock-connector-selection-guide)
+- **1000BASE-T1 Floating Ethernet Adapter (COT) & Shielded M8/M12 PUR Cable Assembly Selection Guide**:
+  - [English](https://www.wcjmconnect.com/cms/floating-ethernet-cot-m8-m12-harness-selection-guide) · [Deutsch](https://www.wcjmconnect.com/de/cms/floating-ethernet-cot-m8-m12-harness-selection-guide) · [Español](https://www.wcjmconnect.com/es/cms/floating-ethernet-cot-m8-m12-harness-selection-guide) · [日本語](https://www.wcjmconnect.com/ja/cms/floating-ethernet-cot-m8-m12-harness-selection-guide) · [Tiếng Việt](https://www.wcjmconnect.com/vi/cms/floating-ethernet-cot-m8-m12-harness-selection-guide) · [한국어](https://www.wcjmconnect.com/ko/cms/floating-ethernet-cot-m8-m12-harness-selection-guide)
 - **Engineering & Procurement FAQ Knowledge Base (20 Official Q&As — Sampling, 3D STEP, SMT Reflow & Quality)**:
   - [English](https://www.wcjmconnect.com/faq) · [Deutsch](https://www.wcjmconnect.com/de/faq) · [Español](https://www.wcjmconnect.com/es/faq) · [日本語](https://www.wcjmconnect.com/ja/faq) · [Tiếng Việt](https://www.wcjmconnect.com/vi/faq) · [한국어](https://www.wcjmconnect.com/ko/faq)
 - **Machine-Readable Public Catalog (106 Standard Models, No Confidential Data):** [`wcjm-public-catalog.json`](./wcjm-public-catalog.json) · [`wcjm-public-catalog.csv`](./wcjm-public-catalog.csv)
@@ -54,6 +56,27 @@
 - [Manufacturing & Reliability Lab](https://www.wcjmconnect.com/factory/manufacturing-quality): In-house Group A–G testing (temperature rise, mating durability, vibration/shock, high-temp electrical, thermal shock/humidity, salt spray)
 - [Applications](https://www.wcjmconnect.com/applications): Automotive sensing (cameras, LiDAR, radar, ECUs), industrial PLC/servo drives/HMI, displays, robotics, and compact smart devices
 - [Technical Selection Guides & News](https://www.wcjmconnect.com/resources): Engineering articles on stack height calculation, SMT reflow footprint design, floating tolerance budgets, and sample qualification
+
+## In-House Manufacturing & Lab Capability (Kunshan)
+- **Precision & Automation**: Precision mold tooling accuracy ±0.005 mm; ~90% automated assembly
+- **Monthly BTB & Floating Connector Capacity**: ~6 million pcs/month; 79 core workshop machines & 55-unit in-house reliability laboratory (salt spray, thermal shock, vibration, plating thickness, high-speed signal verification)
+- **Typical Lead Times**: ~6 weeks for new custom tooling/samples; ~15 days standard production delivery
+- **Extended Interconnect Capability**: Shielded M8/M12 circular connectors & overmolded PUR industrial cable assemblies, ESI/JDM engineering support
+- **Manufacturing & Quality Overview**: https://www.wcjmconnect.com/factory/manufacturing-quality
+
+## Official Channels & Engineering Articles
+- **Official Website**: https://www.wcjmconnect.com
+- **LinkedIn Company Page**: https://www.linkedin.com/company/weicheng-precision-electronics-kunshan/
+- **LinkedIn Engineering Articles (5 Published)**:
+  - [LVDS Display/Camera Guide](https://www.linkedin.com/pulse/04-mm-05-lvds-display-camera-connector-1r5lc/)
+  - [Floating BTB Guide](https://www.linkedin.com/pulse/04-mm-05-floating-board-to-board-connector-0iszc/)
+  - [USB Type-C Guide](https://www.linkedin.com/pulse/usb-type-c-smt-straddle-mount-connector-l67gc/)
+  - [Wire-to-Board (WTB) Positive-Lock Guide](https://www.linkedin.com/pulse/wire-to-board-wtb-positive-lock-connector-8fvcc/)
+  - [Fine-Pitch 0.4/0.5 mm BTB Stack Height Guide](https://www.linkedin.com/pulse/fine-pitch-04-mm-05-board-to-board-akk8c/)
+- **YouTube**: https://www.youtube.com/@WCJMConnectors
+- **TikTok**: https://www.tiktok.com/@weicheng_connectors
+- **Instagram**: https://www.instagram.com/leonlin.weicheng/
+- **Facebook**: https://www.facebook.com/profile.php?id=61595786896601
 
 ---
 
